@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<opml version="1.0">
+ <head>
+  <title>OPML exported from Outlook</title>
+  <dateCreated>Tue, 29 Dec 2026 19:24:05 +0530</dateCreated>
+  <dateModified>Tue, 29 Dec 2026 19:24:05 +0530</dateModified>
+ </head>
+ <body>
+  <outline text="Data Engineering Central" type="rss"
+  xmlUrl="https://dataengineeringcentral.substack.com/feed"/>
+  <outline text="Ploum.net" type="rss" xmlUrl="https://ploum.net/atom_en.xml"/>
+  <outline text="The High Vol Newsletter" type="rss"
+  xmlUrl="https://highvol.substack.com/feed"/>
+  <outline text="Calm Investor Newsletter" type="rss"
+  xmlUrl="https://calm.substack.com/feed"/>
+  <outline text="Buggy Humans in a Messy World" type="rss"
+  xmlUrl="https://buggyhuman.substack.com/feed"/>
+  <outline text="One Useful Thing" type="rss"
+  xmlUrl="https://www.oneusefulthing.org/feed"/>
+  <outline text="Get Down and Shruti" type="rss"
+  xmlUrl="https://srajagopalan.substack.com/feed"/>
+  <outline text="Techmeme" type="rss" xmlUrl="https://www.techmeme.com/feed.xml"/>
+  <outline text="BleepingComputer" type="rss"
+  xmlUrl="https://www.bleepingcomputer.com/feed/"/>
+  <outline text="Simon Willison's Weblog" type="rss"
+  xmlUrl="https://simonwillison.net/atom/everything/"/>
+  <outline text="Yugabyte" type="rss"
+  xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCL9BhSLRowqQ1TyBndhiCEw"/>
+  <outline text="Stephen Cleary (the blog)" type="rss"
+  xmlUrl="http://feeds.feedburner.com/NitoPrograms"/>
+  <outline text="Matt Lakeman" type="rss" xmlUrl="https://mattlakeman.org/feed"/>
+  <outline text="The LT3000 Blog" type="rss"
+  xmlUrl="https://lt3000.blogspot.com/feeds/posts/default"/>
+  <outline text="ISE Developer Blog" type="rss"
+  xmlUrl="https://devblogs.microsoft.com/ise/feed/"/>
+  <outline text="Monika Halan" type="rss"
+  xmlUrl="https://www.monikahalan.com/feed/"/>
+  <outline text="Martin Kleppmann's blog" type="rss"
+  xmlUrl="https://feeds.feedburner.com/martinkl"/>
+  <outline text="Filippo Valsorda" type="rss"
+  xmlUrl="https://words.filippo.io/rss/"/>
+  <outline text="Derek Thompson" type="rss"
+  xmlUrl="https://www.derekthompson.org/feed"/>
+  <outline text="Zerodha Tech Blog" type="rss"
+  xmlUrl="https://zerodha.tech/index.xml"/>
+  <outline text="Simon Eskildsen" type="rss"
+  xmlUrl="https://sirupsen.com/atom.xml"/>
+  <outline text="Puliyabaazi Hindi Podcast पुलियाबाज़ी हिन्दी पॉडकास्ट"
+  type="rss" xmlUrl="https://api.substack.com/feed/podcast/2385534.rss"/>
+  <outline text="Construction Physics" type="rss"
+  xmlUrl="https://www.construction-physics.com/feed"/>
+  <outline text="Waraich_PS" type="rss"
+  xmlUrl="https://waraichps.substack.com/feed"/>
+  <outline text="AI for data science" type="rss"
+  xmlUrl="https://substack.hadley.nz/feed"/>
+  <outline text="Patrick Loeber" type="rss"
+  xmlUrl="https://patloeber.com/rss.xml"/>
+  <outline text="ploeh blog" type="rss" xmlUrl="https://blog.ploeh.dk/rss.xml"/>
+  <outline text="Stephen Toub - MSFT, Author at .NET Blog" type="rss"
+  xmlUrl="https://devblogs.microsoft.com/dotnet/author/toub/feed/"/>
+  <outline text="The Pursuit of Happiness" type="rss"
+  xmlUrl="https://scottsumner.substack.com/feed"/>
+  <outline text="Ardalis.com on Ardalis (Steve Smith)" type="rss"
+  xmlUrl="https://ardalis.com/index.xml"/>
+  <outline text="charity.wtf" type="rss" xmlUrl="https://charity.wtf/feed"/>
+  <outline text="Recomendo" type="rss" xmlUrl="https://www.recomendo.com/feed"/>
+  <outline text=" The Joe Walker Podcast " type="rss"
+  xmlUrl="https://josephnoelwalker.com/rss/"/>
+  <outline text="Leonardo de Moura" type="rss"
+  xmlUrl="https://leodemoura.github.io/feed.xml"/>
+  <outline text="Takshashila Geospatial Bulletin " type="rss"
+  xmlUrl="https://geospatialbulletin.substack.com/feed"/>
+  <outline text="ClickHouse Blog" type="rss"
+  xmlUrl="https://clickhouse.com/rss.xml"/>
+  <outline text="Eli Bendersky's website" type="rss"
+  xmlUrl="https://eli.thegreenplace.net/feeds/all.atom.xml"/>
+  <outline text="Buy The Dip" type="rss" xmlUrl="https://btfd.substack.com/feed"/>
+  <outline text="The Better Letter " type="rss"
+  xmlUrl="https://betterletter.substack.com/feed"/>
+  <outline text="Hacker Newsletter" type="rss"
+  xmlUrl="https://buttondown.com/hacker-newsletter/rss"/>
+  <outline text="Marginal Revolution" type="rss"
+  xmlUrl="https://feeds.feedblitz.com/marginalrevolution"/>
+  <outline text="ChinaTalk" type="rss" xmlUrl="https://www.chinatalk.media/feed"/>
+  <outline text="Market Sense." type="rss"
+  xmlUrl="https://marketsense.substack.com/feed"/>
+  <outline text="TheJaggi" type="rss"
+  xmlUrl="https://thejaggi.blogspot.com/feeds/posts/default?alt=rss"/>
+  <outline text="Bruce Momjian: Postgres Blog" type="rss"
+  xmlUrl="https://momjian.us/main/rss/pgblog.xml"/>
+  <outline text=" Nitin, you can't be serious!" type="rss"
+  xmlUrl="https://www.nitinpai.in/feed.rss"/>
+  <outline text="The Leap Blog" type="rss"
+  xmlUrl="https://blog.theleapjournal.org/feeds/posts/default"/>
+  <outline text="Sarcastosaurus" type="rss"
+  xmlUrl="https://xxtomcooperxx.substack.com/feed"/>
+  <outline text="Forging India" type="rss"
+  xmlUrl="https://indiaemerges.substack.com/feed"/>
+  <outline text="Scott Hanselman &#128120;&#127997;&#128029;&#127790;"
+  type="rss" xmlUrl="https://hachyderm.io/@shanselman.rss"/>
+  <outline text="Simon Willison’s Newsletter" type="rss"
+  xmlUrl="https://simonw.substack.com/feed"/>
+  <outline text="Ben Dicken" type="rss" xmlUrl="https://benjdd.com/rss.xml%20"/>
+  <outline text="Dare Obasanjo" type="rss"
+  xmlUrl="https://mas.to/@carnage4life.rss"/>
+  <outline text="Metadata" type="rss"
+  xmlUrl="https://muratbuffalo.blogspot.com/feeds/posts/default"/>
+  <outline text="tecosystems" type="rss"
+  xmlUrl="https://redmonk.com/sogrady/feed/"/>
+  <outline text="Elevate" type="rss" xmlUrl="https://addyo.substack.com/feed"/>
+  <outline text="Martin Kleppmann" type="rss"
+  xmlUrl="https://speakerdeck.com/ept.rss"/>
+  <outline text="DEV Community: Morgan Willis" type="rss"
+  xmlUrl="https://dev.to/feed/morganwilliscloud"/>
+  <outline text="The Pink Report" type="rss"
+  xmlUrl="https://danielpink.substack.com/feed"/>
+  <outline text="The Indian Matrix" type="rss"
+  xmlUrl="https://indianmatrix.substack.com/feed"/>
+  <outline text="The Data Intelligence Platform" type="rss"
+  xmlUrl="https://dataintelligenceplatform.substack.com/feed"/>
+  <outline text="XKDR Forum" type="rss" xmlUrl="https://xkdr.substack.com/feed"/>
+  <outline text="The Works in Progress Newsletter" type="rss"
+  xmlUrl="https://www.worksinprogress.news/feed"/>
+  <outline text="Perun" type="rss"
+  xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCC3ehuUksTyQ7bbjGntmx3Q"/>
+  <outline text="The Indic Prism" type="rss"
+  xmlUrl="https://rshinde.substack.com/feed"/>
+  <outline text="morling.dev -- Blog" type="rss"
+  xmlUrl="https://www.morling.dev/blog/index.xml"/>
+  <outline text="a16z" type="rss" xmlUrl="https://www.a16z.news/feed"/>
+  <outline text="Martin Fowler" type="rss"
+  xmlUrl="https://martinfowler.com/feed.atom"/>
+  <outline text="Articles – Jason Zweig" type="rss"
+  xmlUrl="https://jasonzweig.com/articles/feed"/>
+  <outline text="DEV Community: Franck Pachot" type="rss"
+  xmlUrl="https://dev.to/feed/franckpachot"/>
+  <outline text="Blog on Kailash Nadh / Personal homepage" type="rss"
+  xmlUrl="https://nadh.in/index.xml"/>
+  <outline text="freefincal" type="rss" xmlUrl="https://freefincal.com/feed/"/>
+  <outline text="Armin Ronacher's Thoughts and Writings" type="rss"
+  xmlUrl="https://lucumr.pocoo.org/feed.xml"/>
+  <outline text="In My Tribe" type="rss"
+  xmlUrl="https://arnoldkling.substack.com/feed"/>
+  <outline text="Postgres Weekly" type="rss"
+  xmlUrl="https://cprss.s3.amazonaws.com/postgresweekly.com.xml"/>
+  <outline text="Seeking Wisdom" type="rss"
+  xmlUrl="https://janav.wordpress.com/feed"/>
+  <outline text="Shiṣṭagoṣṭhī | The High Table" type="rss"
+  xmlUrl="https://eruditus.substack.com/feed"/>
+  <outline text="Aryamman’s Substack" type="rss"
+  xmlUrl="https://aryamman.substack.com/feed"/>
+  <outline text="Alpha Ideas" type="rss" xmlUrl="http://alphaideas.in/feed"/>
+  <outline text="USENIX" type="rss"
+  xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4-GrpQBx6WCGwmwozP744Q"/>
+  <outline text="The Technium" type="rss"
+  xmlUrl="https://feedpress.me/thetechnium"/>
+  <outline text="Samir Varma" type="rss"
+  xmlUrl="https://samirvarma.substack.com/feed"/>
+  <outline text="Small Datum" type="rss"
+  xmlUrl="https://smalldatum.blogspot.com/feeds/posts/default"/>
+  <outline text="Glenn Diesen’s Substack" type="rss"
+  xmlUrl="https://glenndiesen.substack.com/feed"/>
+  <outline text="Rupak Chattopadhyay" type="rss"
+  xmlUrl="https://rupakchattopadhyay.substack.com/feed"/>
+  <outline text="Anticipating the Unintended" type="rss"
+  xmlUrl="https://publicpolicy.substack.com/feed"/>
+  <outline text="Quest for Value" type="rss"
+  xmlUrl="https://kiraninvestsandlearns.wordpress.com/rss"/>
+  <outline text="Filter Coffee ☕" type="rss"
+  xmlUrl="https://filtercoffee.substack.com/feed"/>
+ </body>
+</opml>
